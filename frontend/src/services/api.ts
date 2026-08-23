@@ -1,7 +1,7 @@
 ﻿import axios from 'axios';
 
 const api = axios.create({
-  baseURL: '/api/v1',
+  baseURL: 'https://furnishop-backend-q3cd.onrender.com/api/v1',
   headers: { 'Content-Type': 'application/json' },
 });
 
@@ -10,9 +10,6 @@ api.interceptors.request.use((config) => {
   const token = localStorage.getItem('token');
   if (token) {
     config.headers.Authorization = 'Bearer ' + token;
-  }
-  if (config.method && ['post', 'put', 'patch'].includes(config.method)) {
-    config.headers['Idempotency-Key'] = crypto.randomUUID();
   }
   return config;
 });
@@ -23,9 +20,7 @@ api.interceptors.response.use(
   (error) => {
     if (error.response?.status === 401) {
       localStorage.removeItem('token');
-      if (window.location.pathname !== '/login') {
-        window.location.href = '/login';
-      }
+      window.location.href = '/login';
     }
     return Promise.reject(error);
   }
