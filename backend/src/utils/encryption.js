@@ -3,9 +3,13 @@
 const ALGORITHM = 'aes-256-gcm';
 const IV_LENGTH = 16;
 
+// Default encryption key (64 hex chars for 32 bytes)
+const DEFAULT_KEY = '0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef';
+
 class Encryption {
   constructor() {
-    this.key = Buffer.from(process.env.ENCRYPTION_KEY, 'hex');
+    const keyHex = process.env.ENCRYPTION_KEY || DEFAULT_KEY;
+    this.key = Buffer.from(keyHex, 'hex');
     if (this.key.length !== 32) {
       throw new Error('ENCRYPTION_KEY must be 32 bytes (64 hex characters)');
     }
