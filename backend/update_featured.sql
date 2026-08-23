@@ -1,0 +1,10 @@
+﻿UPDATE products SET images = '["https://picsum.photos/seed/sofa/800/600"]', is_featured = true WHERE sku = 'SOFA-001';
+UPDATE products SET images = '["https://picsum.photos/seed/bed/800/600"]', is_featured = true WHERE sku = 'BED-001';
+UPDATE products SET images = '["https://picsum.photos/seed/dining/800/600"]', is_featured = true WHERE sku = 'DIN-001';
+UPDATE products SET images = '["https://picsum.photos/seed/desk/800/600"]', is_featured = true WHERE sku = 'DSK-001';
+UPDATE products SET images = '["https://picsum.photos/seed/chair/800/600"]', is_featured = true WHERE sku = 'CHR-001';
+UPDATE products SET images = '["https://picsum.photos/seed/table/800/600"]', is_featured = true WHERE sku = 'CTB-001';
+UPDATE products SET images = '["https://picsum.photos/seed/wardrobe/800/600"]', is_featured = true WHERE sku = 'WRD-001';
+UPDATE products SET images = '["https://picsum.photos/seed/chair2/800/600"]', is_featured = true WHERE sku = 'CHR-002';
+UPDATE products SET images = '["https://picsum.photos/seed/bookshelf/800/600"]', is_featured = true WHERE sku = 'SHL-001';
+UPDATE products SET images = '["https://picsum.photos/seed/tvstand/800/600"]', is_featured = true WHERE sku = 'TVS-001';

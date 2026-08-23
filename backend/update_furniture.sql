@@ -1,0 +1,10 @@
+UPDATE products SET images = '["https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=800"]', is_featured = true WHERE sku = 'SOFA-001';
+UPDATE products SET images = '["https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?w=800"]', is_featured = true WHERE sku = 'BED-001';
+UPDATE products SET images = '["https://images.unsplash.com/photo-1617806118233-18e1de247200?w=800"]', is_featured = true WHERE sku = 'DIN-001';
+UPDATE products SET images = '["https://images.unsplash.com/photo-1518455027359-f3f8164ba6bd?w=800"]', is_featured = true WHERE sku = 'DSK-001';
+UPDATE products SET images = '["https://images.unsplash.com/photo-1567538096630-e0c55bd6374c?w=800"]', is_featured = true WHERE sku = 'CHR-001';
+UPDATE products SET images = '["https://images.unsplash.com/photo-1533090481720-856c6e3c1fdc?w=800"]', is_featured = true WHERE sku = 'CTB-001';
+UPDATE products SET images = '["https://images.unsplash.com/photo-1595428774223-ef52624120d2?w=800"]', is_featured = true WHERE sku = 'WRD-001';
+UPDATE products SET images = '["https://images.unsplash.com/photo-1580480055273-228ff5388ef8?w=800"]', is_featured = true WHERE sku = 'CHR-002';
+UPDATE products SET images = '["https://images.unsplash.com/photo-1594620302200-9a762244a156?w=800"]', is_featured = true WHERE sku = 'SHL-001';
+UPDATE products SET images = '["https://images.unsplash.com/photo-1558882224-dda166733046?w=800"]', is_featured = true WHERE sku = 'TVS-001';
